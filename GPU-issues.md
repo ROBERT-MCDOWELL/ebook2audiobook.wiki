@@ -1,4 +1,4 @@
-## Help! torch library is not compatible with My NVIDIA/ROCm/XPU GPU!
+## Help! torch library is not compatible with My NVIDIA/ROCm/XPU/Jetson GPU!
 
 ### Check if the toolkit and which version is installed
 
