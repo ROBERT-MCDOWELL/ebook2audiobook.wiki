@@ -3,7 +3,7 @@
 >[!NOTE]
   This Wiki is useful in case of the normal installation from "[./]ebook2audiobook.[sh/cmd]" fails.
   Using DEVICE_TAG=[XXX] is a temporary way to possibly solve your issue, however for a long term and stable
-  solution is to report your issue to the issues section.
+  solution please report your issue to the issues section.
 
 ### Check if the toolkit and which version is installed
 
