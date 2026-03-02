@@ -47,7 +47,7 @@ cd ebook2audiobook
     DEVICE_TAG=[XXX] ./ebook2audiobook.sh
 ```
 
-### Docker mode
+### Container mode
 
 1. Build
 
