@@ -1,5 +1,10 @@
 ## Help! torch library is not compatible with My NVIDIA/ROCm/XPU/Jetson GPU!
 
+>[!NOTE]
+  This Wiki is useful in case of the normal installation from "[./]ebook2audiobook.[sh/cmd]" fails.
+  Using DEVICE_TAG=[XXX] is a temporary way to possibly solve your issue, however for a long term and stable
+  solution is to report your issue to the issues section.
+
 ### Check if the toolkit and which version is installed
 
 ```bash
@@ -51,15 +56,25 @@ cd ebook2audiobook
 
 # Windows
     # Hardware autodetection
-    ebook2audiobook.cmd --script_mode build_docker
+        # Docker:
+        ebook2audiobook.cmd --script_mode build_docker
+        # Docker Compose:
+        ebook2audiobook.cmd --script_mode build_docker --docker_mode compose
+        # Podman Compose:
+        ebook2audiobook.cmd --script_mode build_docker --docker_mode podman
     # Hardware tagged
-    set DEVICE_TAG=[XXX] && ebook2audiobook.cmd --script_mode build_docker
+        Use: set DEVICE_TAG=[XXX] && ebook2audiobook.cmd ...
 
 # Linux/MacOS
     # Hardware autodetection
-    ./ebook2audiobook.sh --script_mode build_docker
+        # Docker:
+        DEVICE_TAG=[XXX] ./ebook2audiobook.sh --script_mode build_docker
+        # Docker Compose:
+        DEVICE_TAG=[XXX] ./ebook2audiobook.sh --script_mode build_docker --script_mode compose
+        # Docker Podman:
+        DEVICE_TAG=[XXX] ./ebook2audiobook.sh --script_mode build_docker --script_mode podman
     # Hardware tagged
-    DEVICE_TAG=[XXX] ./ebook2audiobook.sh --script_mode build_docker
+        Use: DEVICE_TAG=[XXX] ./ebook2audiobook.sh ...
 ```
 
 2. Run
