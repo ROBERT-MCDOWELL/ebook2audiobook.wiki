@@ -109,7 +109,7 @@ cd ebook2audiobook
           DEVICE_TAG=cu128 docker compose --profile gpu run --rm ebook2audiobook --headless --ebook "/app/ebooks/myfile.pdf" --voice /app/voices/eng/adult/female/some_voice.wav etc..
 # Podman Compose (i.e. cuda 12.8:
         # Run Gradio GUI:
-          DEVICE_TAG=cu128 podman-compose -f podman-compose.yml up
+          DEVICE_TAG=cu128 podman-compose -f podman-compose.yml --profile gpu up
         # Run Headless mode:
-          DEVICE_TAG=cu128 podman-compose -f podman-compose.yml run --rm ebook2audiobook --headless --ebook "/app/ebooks/myfile.pdf" --voice /app/voices/eng/adult/female/some_voice.wav etc..
+          DEVICE_TAG=cu128 podman-compose -f podman-compose.yml --profile gpu run --rm ebook2audiobook-gpu --headless --ebook "/app/ebooks/myfile.pdf" --voice /app/voices/eng/adult/female/some_voice.wav etc..
 ```
